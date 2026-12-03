@@ -1,0 +1,34 @@
+{
+  "projects": [
+    {
+      "title": "Proyecto de Física",
+      "description": "Diseñamos una arquitectura en protoboard donde, mediante Arduino, podemos controlar un robot que se mueve en el agua y que puede ser controlado mediante una aplicación web.",
+      "technologies": ["Arduino", "Python", "JavaScript"]
+    },
+    {
+      "title": "Merca UP",
+      "description": "Plataforma de comercio electrónico para la universidad donde se mostraba un catálogo de productos.",
+      "technologies": ["HTML", "CSS", "JavaScript"]
+    }
+  ],
+  "events": [
+    {
+      "tag": "Playera más grande",
+      "title": "La playera más grande generada 2026",
+      "description": "Presentación de la playera más grande fabricada en 2026 con personas.",
+      "image": "assets/playera.jpg",
+      "alt_text": "Grupo de personas sosteniendo la playera más grande fabricada en el evento"
+    },
+    {
+      "tag": "Exposiciones de proyectos",
+      "title": "Exposición de Proyectos 2026",
+      "description": "Exposición de los proyectos desarrollados durante el año 2026.",
+      "image": "assets/expo.jpg",
+      "alt_text": "Asistentes recorriendo los stands de la exposición de proyectos"
+    }
+  ],
+  "certifications": [
+    {"name": "AWS Certified Solutions Architect", "institution": "Amazon Web Services (AWS)", "year": 2025},
+    {"name": "Cisco Packet Tracer", "institution": "NetAcad", "year": 2025}
+  ]
+}

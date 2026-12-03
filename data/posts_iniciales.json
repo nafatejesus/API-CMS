@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "html-semantico",
+    "display_date": "2025-06-18",
+    "category": "HTML",
+    "title": "HTML semántico: la base invisible de una gran web",
+    "summary": "Descubre cómo una estructura bien pensada mejora la accesibilidad, el SEO y la experiencia de quienes visitan tu sitio.",
+    "body": "Usar `<header>`, `<main>`, `<article>` y `<footer>` en lugar de `<div>` para todo ayuda a los lectores de pantalla y a los buscadores a entender la página.\n\n## Por qué importa\n\nUna estructura clara también hace que tu propio código sea más fácil de leer y mantener."
+  },
+  {
+    "slug": "css-grid",
+    "display_date": "2025-06-12",
+    "category": "CSS",
+    "title": "Layouts modernos con CSS Grid, sin complicaciones",
+    "summary": "Una guía práctica para dominar Grid y construir interfaces flexibles que se adapten a cualquier pantalla.",
+    "body": "Con `display: grid` y `grid-template-columns` puedes definir columnas en una línea.\n\n## Responsive sin media queries\n\nCombinar `repeat(auto-fit, minmax(240px, 1fr))` permite que las tarjetas se acomoden solas."
+  },
+  {
+    "slug": "async-await",
+    "display_date": "2025-06-05",
+    "category": "JavaScript",
+    "title": "Entendiendo async/await de una vez por todas",
+    "summary": "Promesas, asincronía y manejo de errores explicados con ejemplos sencillos para aplicar hoy mismo.",
+    "body": "`async/await` es una forma más legible de trabajar con promesas.\n\n## Manejo de errores\n\nEnvuelve las llamadas con `try/catch` para capturar fallos de red sin romper tu aplicación."
+  }
+]
